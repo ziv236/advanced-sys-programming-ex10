@@ -12,7 +12,7 @@ export default function Login() {
       <TextInput placeholder="Email address" style={styles.input} placeholderTextColor="#8E8E93" />
       <TextInput placeholder="Password" style={styles.input} secureTextEntry placeholderTextColor="#8E8E93" />
       <AppButton
-        title="Let's go!"
+        title="discover news!"
         onPress={() => router.replace('/(tabs)')}
       />
     </View>

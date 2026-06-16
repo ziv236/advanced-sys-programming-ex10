@@ -10,7 +10,7 @@ export default function ArticleCard({ article }) {
       <Image source={article.image} style={styles.image} />
       <View style={styles.content}>
         <View style={styles.headerRow}>
-          <Text style={styles.meta}>2h ago</Text>
+          <Text style={styles.meta}>{new Date().toLocaleDateString()}</Text>
           <Text style={styles.category}>{article.trending ? " TRENDING" : ""}</Text>
         </View>
         <Text style={styles.title}>{article.title}</Text>

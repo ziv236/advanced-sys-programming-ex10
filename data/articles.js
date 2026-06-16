@@ -39,4 +39,12 @@ export const articlesList = [
     image: require('../assets/icon.png'),
     trending: true
   },
+  {
+    id: '6',
+    author: 'Myself',
+    title: 'EX10 - React Native',
+    content: 'Exercise on react native on an Android device I had problems with git because it created a new repo for me inside.',
+    image: require('../assets/icon.png'),
+    trending: true
+  },
 ];

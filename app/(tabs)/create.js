@@ -1,4 +1,4 @@
-import { View, TextInput } from 'react-native';
+import { View, TextInput, Alert } from 'react-native';
 import { useRouter } from 'expo-router';
 import AppButton from '../../components/MainButton';
 import { styles } from '../../styles/create.styles';
@@ -11,7 +11,10 @@ export default function Create() {
       <TextInput placeholder="Content" style={[styles.input, { height: 100 }]} multiline />
       <AppButton
         title="Create"
-        onPress={() => router.replace('/')}
+        onPress={() => {
+          Alert.alert('Success', 'Article created!');
+          router.replace('/');
+        }}
       />
     </View>
   );
